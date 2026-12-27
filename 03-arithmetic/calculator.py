@@ -6,4 +6,7 @@ b = float(input("Enter the second number: "))
 print("Sum = ", a+b)
 print("Diff = ", a-b)
 print("Pro = ", a*b)
-print("Quo = ", a/b)
+if b != 0:
+    print("Quotient:", a / b)
+else:
+    print("Cannot divide by zero")
