@@ -9,11 +9,27 @@ choice = int(input("Enter your choice: "))
 
 if choice == 1:
     print("Add")
+    a = float(input("enter the number a: "))
+    b = float(input("enter the number b: "))
+    print(a, "+", b, "=", a+b)
 elif choice == 2:
     print("Subtract")
+    a = float(input("enter the number a: "))
+    b = float(input("enter the number b: "))
+    print(a, "-", b, "=", a-b)
 elif choice == 3:
     print("Multiply")
+    a = float(input("enter the number a: "))
+    b = float(input("enter the number b: "))
+    print(a, "*", b, "=", a*b)
 elif choice == 4:
     print("Divide")
+    a = float(input("enter the number a: "))
+    b = float(input("enter the number b: "))
+
+    if b == 0:
+        print("zero")
+    else:
+        print(a, "/", b, "=", a/b)
 elif choice == 0:
     print("Exit")
