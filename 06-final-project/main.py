@@ -1,3 +1,4 @@
+# Initialize choice
 choice = -1
 
 while choice != 0:
@@ -36,12 +37,9 @@ while choice != 0:
         b = float(input("enter the number b: "))
 
         if b == 0:
-            print("Error: Division by zero")
+            print("zero")
         else:
             print(a, "/", b, "=", a/b)
 
     elif choice == 0:
-        print("End of program. Goodbye!")
-
-    else:
-        print("Unknown option")
+        print("Exit")
