@@ -37,9 +37,12 @@ while choice != 0:
         b = float(input("enter the number b: "))
 
         if b == 0:
-            print("zero")
+            print("Error: Division by zero")
         else:
             print(a, "/", b, "=", a/b)
 
     elif choice == 0:
-        print("Exit")
+        print("End of program. Goodbye!")
+
+    else:
+        print("Unknown option")
